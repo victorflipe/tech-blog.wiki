@@ -1,4 +1,4 @@
-### challenge-gd
+### tech-blog
 
 - [[Início|Home]]
 - [[Fluxo de Trabalho (Git & GitHub)|Fluxo-de-Trabalho-Git-e-GitHub]]

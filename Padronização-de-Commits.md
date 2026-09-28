@@ -1,6 +1,6 @@
 # Padronização de Commits
 
-Este documento define como o repositório **challenge-gd (TechBlog)** escreve mensagens de commit e como elas se relacionam com o **Semantic Versioning (SemVer)**.
+Este documento define como o repositório **tech-blog (TechBlog)** escreve mensagens de commit e como elas se relacionam com o **Semantic Versioning (SemVer)**.
 
 O projeto adota **[Conventional Commits](https://www.conventionalcommits.org/)**. Esse padrão deixa o histórico legível, facilita o changelog e determina de forma automática se a próxima versão é `MAJOR`, `MINOR` ou `PATCH`.
 

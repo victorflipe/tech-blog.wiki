@@ -1,6 +1,6 @@
 # Fluxo de Trabalho — Git & GitHub
 
-Este documento define o **padrão de trabalho com Git e GitHub** do repositório **challenge-gd (TechBlog)**. É obrigatório para todos os colaboradores — humanos e agentes de IA.
+Este documento define o **padrão de trabalho com Git e GitHub** do repositório **tech-blog (TechBlog)**. É obrigatório para todos os colaboradores — humanos e agentes de IA.
 
 Adotamos o **GitHub Flow (modificado)**: branches curtas a partir de `dev`, integração via Pull Request e promoção controlada para produção.
 
@@ -89,7 +89,7 @@ Nome — @usuario-github
 
 ## Link da Task
 <!-- GitHub Issue / Project -->
-https://github.com/victorflipe/challenge-gd/issues/...
+https://github.com/victorflipe/tech-blog/issues/...
 
 ## Resumo do que foi feito
 <!-- Descrição sucinta das alterações ou novas funcionalidades -->

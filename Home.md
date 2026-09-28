@@ -1,6 +1,6 @@
-# TechBlog (challenge-gd)
+# TechBlog
 
-Bem-vindo à wiki do **challenge-gd** — MVP de compartilhamento de artigos (FastAPI + React + Postgres).
+Bem-vindo à wiki do repositório **tech-blog** — MVP de compartilhamento de artigos (FastAPI + React + Postgres).
 
 Aqui ficam os padrões de **Git**, **Pull Request** e **commits** adotados neste repositório, alinhados à documentação [Docawave](https://github.com/Thiafa/docawave-docs/wiki).
 
